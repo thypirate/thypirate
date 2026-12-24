@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi, I'm Ricardo Barros</h1>
+  <h1>Hi, I'm Ricardo </h1>
   <p>Full-stack software engineer</p>
   <img src="https://komarev.com/ghpvc/?username=thypirate&label=Profile%20views&color=0e75b6&style=flat" alt="thypirate" />
 </div>
