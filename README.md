@@ -13,7 +13,7 @@
 
 ## Recomps
 
-Here are some classic ps1 games brought to PC through static recompilation using PSXRecomp..
+Here are some classic ps1 games brought to PC through static recompilation using PSXRecomp.
 
 - **Syphon Filter** — [Original](https://github.com/thypirate/syphon-filter-1-recomp) · [2](https://github.com/thypirate/syphon-filter-2-recomp) · [3](https://github.com/thypirate/syphon-filter-3-recomp).
 - **[Porsche Challenge](https://github.com/thypirate/porsche-challenge-recomp)**
