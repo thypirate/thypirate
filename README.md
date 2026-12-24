@@ -1,16 +1,28 @@
-## Hi there 👋
+<div align="center">
+  <h1>Hi, I'm Ricardo Barros</h1>
+  <p>Full-stack software engineer</p>
+  <img src="https://komarev.com/ghpvc/?username=thypirate&label=Profile%20views&color=0e75b6&style=flat" alt="thypirate" />
+</div>
 
-<!--
-**thypirate/thypirate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Projects
 
-Here are some ideas to get you started:
+- **[biodiv-cv](https://github.com/thypirate/biodiv-cv)** brings together species observations, conservation status and protected areas across Cabo Verde in one open API built with Python and FastAPI.
+- **[Europe Recycling](https://github.com/thypirate/europe-recycling)** lets you compare municipal waste recycling rates across Europe on an interactive 3D globe built with React and Three.js.
+- **[My Résumé](https://github.com/thypirate/my-resume)** turns my CV into a game you can explore, built with TypeScript, React and PixiJS.
+- **[vsmrwhite](https://github.com/thypirate/vsmrwhite)** is a social deduction game you can play inside VS Code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Recomps
+
+Here are some classic ps1 games brought to PC through static recompilation using PSXRecomp..
+
+- **Syphon Filter** — [Original](https://github.com/thypirate/syphon-filter-1-recomp) · [2](https://github.com/thypirate/syphon-filter-2-recomp) · [3](https://github.com/thypirate/syphon-filter-3-recomp).
+- **[Porsche Challenge](https://github.com/thypirate/porsche-challenge-recomp)**
+- **[Circuit Breakers](https://github.com/thypirate/circuit-breakers-recomp)**
+
+I share build helpers and visual presets in [psx-port-common](https://github.com/thypirate/psx-port-common) and document my AI-assisted workflow in [psx-recomp-skills](https://github.com/thypirate/psx-recomp-skills).
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,vue,nuxtjs,react,nodejs,nestjs,py,fastapi,c,linux" alt="TypeScript, Vue, Nuxt, React, Node.js, NestJS, Python, FastAPI, C and Linux">
+</p>
+
+<p align="center"><a href="https://github.com/thypirate?tab=repositories">Browse all repositories</a></p>
