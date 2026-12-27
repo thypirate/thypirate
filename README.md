@@ -22,7 +22,7 @@ Here are some classic ps1 games brought to PC through static recompilation using
 I share build helpers and visual presets in [psx-port-common](https://github.com/thypirate/psx-port-common) and document my AI-assisted workflow in [psx-recomp-skills](https://github.com/thypirate/psx-recomp-skills).
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,vue,nuxtjs,react,nodejs,nestjs,py,fastapi,c,linux" alt="TypeScript, Vue, Nuxt, React, Node.js, NestJS, Python, FastAPI, C and Linux">
+  <img src="https://skillicons.dev/icons?i=ts,js,php,java,py,c,vue,nuxtjs,react,threejs,sass,tailwind,nodejs,nestjs,fastapi,spring,mongodb,mysql,sqlite,redis,docker,linux&perline=11" alt="TypeScript, JavaScript, PHP, Java, Python, C, Vue.js, Nuxt, React, Three.js, Sass, Tailwind CSS, Node.js, NestJS, FastAPI, Spring Boot, MongoDB, MySQL, SQLite, Redis, Docker and Linux">
 </p>
 
 <p align="center"><a href="https://github.com/thypirate?tab=repositories">Browse all repositories</a></p>
