@@ -10,6 +10,7 @@
 - **[mini-dataspace](https://github.com/thypirate/mini-dataspace)** is a small learning project where organisations agree on terms by machine before sharing data, and every read is checked against those terms, built with Python and FastAPI.
 - **[Europe Recycling](https://github.com/thypirate/europe-recycling)** lets you compare municipal waste recycling rates across Europe on an interactive 3D globe built with React and Three.js.
 - **[My Résumé](https://github.com/thypirate/my-resume)** turns my CV into a game you can explore, built with TypeScript, React and PixiJS.
+- **[The Platter](https://github.com/thypirate/the-platter)** is a just-for-fun, privacy-first browser extension that explains cookies in plain words and rejects cookie banners, built with TypeScript.
 - **[vsmrwhite](https://github.com/thypirate/vsmrwhite)** is a social deduction game you can play inside VS Code.
 
 ## Recomps
