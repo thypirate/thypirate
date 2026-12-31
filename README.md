@@ -12,6 +12,7 @@
 - **[My Résumé](https://github.com/thypirate/my-resume)** turns my CV into a game you can explore, built with TypeScript, React and PixiJS.
 - **[The Platter](https://github.com/thypirate/the-platter)** privacy-first browser extension that explains cookies in plain words and rejects cookie banners, built with TypeScript.
 - **[vsmrwhite](https://github.com/thypirate/vsmrwhite)** is a social deduction game you can play inside VS Code.
+- **[VSCats](https://github.com/thypirate/vscats)** is a VS Code extension that shows cat GIFs, with a reward cat when your build passes and a sad one when it fails.
 
 ## Recomps
 
