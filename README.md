@@ -21,6 +21,8 @@ Here are some classic ps1 games brought to PC through static recompilation using
 - **Syphon Filter** — [Original](https://github.com/thypirate/syphon-filter-1-recomp) · [2](https://github.com/thypirate/syphon-filter-2-recomp) · [3](https://github.com/thypirate/syphon-filter-3-recomp).
 - **[Porsche Challenge](https://github.com/thypirate/porsche-challenge-recomp)**
 - **[Circuit Breakers](https://github.com/thypirate/circuit-breakers-recomp)**
+- **[Spider-Man](https://github.com/thypirate/spider-man-recomp)**
+- **[Duke Nukem: Land of the Babes](https://github.com/thypirate/duke-nukem-land-of-the-babes-recomp)**
 
 I share build helpers and visual presets in [psx-port-common](https://github.com/thypirate/psx-port-common) and document my AI-assisted workflow in [psx-recomp-skills](https://github.com/thypirate/psx-recomp-skills).
 
